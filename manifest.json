@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Freight Rate Calculator",
+  "version": "1.0.0",
+  "description": "Estimate freight costs from distance and rate per mile. Works offline, with no login or data collection.",
+  "action": {
+    "default_title": "Freight Rate Calculator",
+    "default_popup": "popup.html"
+  }
+}

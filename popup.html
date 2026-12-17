@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freight Rate Calculator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Freight Rate Calculator</h1>
+    <p>Quick linehaul cost estimates</p>
+  </header>
+
+  <main>
+    <form id="calculator" novalidate>
+      <label for="distance">Distance (miles)</label>
+      <input type="text" id="distance" inputmode="decimal" autocomplete="off"
+             placeholder="e.g. 850" aria-describedby="error" autofocus>
+
+      <label for="rate">Rate per mile (USD)</label>
+      <input type="text" id="rate" inputmode="decimal" autocomplete="off"
+             placeholder="e.g. 2.45" aria-describedby="error">
+
+      <p id="error" role="alert"></p>
+
+      <div class="buttons">
+        <button type="submit" id="calculate">Calculate</button>
+        <button type="reset" id="clear">Clear</button>
+      </div>
+    </form>
+
+    <section class="result" aria-live="polite">
+      <h2>Estimated freight cost</h2>
+      <output id="total">$0.00</output>
+      <p id="breakdown">Enter distance and rate to begin.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Estimate only. Excludes fuel surcharge, tolls and accessorial fees.</p>
+    <a href="https://unitedfreightnetwork.com/" target="_blank" rel="noopener noreferrer">United Freight Network</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
